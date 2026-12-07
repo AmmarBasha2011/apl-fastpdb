@@ -2,7 +2,7 @@
   "name": "fastpdb",
   "package": "fastpdb",
   "version": "1.0.0",
-  "title": "مكتبة fastpdb — مكتبة fastpdb للغة APL للغة APL",
+  "title": "مكتبة fastpdb للغة APL",
   "description": "مكتبة fastpdb للغة APL. كلمات عربية للغة APL تلف حزمة fastpdb.",
   "entry": "fastpdb_funcs.py",
   "license": "PSF-2.0",
