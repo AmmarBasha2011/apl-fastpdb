@@ -1,0 +1,20 @@
+{
+  "name": "fastpdb",
+  "package": "fastpdb",
+  "version": "1.0.0",
+  "title": "مكتبة fastpdb — مكتبة fastpdb للغة APL للغة APL",
+  "description": "مكتبة fastpdb للغة APL. كلمات عربية للغة APL تلف حزمة fastpdb.",
+  "entry": "fastpdb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastpdb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastpdb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastpdb"
+}
